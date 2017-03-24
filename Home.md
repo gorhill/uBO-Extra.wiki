@@ -1,1 +1,1 @@
-Welcome to the uBO-Extra wiki!
+- [Sites on which uBO-Extra is useful](https://github.com/gorhill/uBO-Extra/wiki/Sites-on-which-uBO-Extra-is-useful)
