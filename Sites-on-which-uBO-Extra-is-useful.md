@@ -63,3 +63,15 @@ Sites:
 - weather.com
 - windsorstar.com
 - wowhead.com
+
+## Upmanager
+
+- allthetests.com
+- biology-online.org
+- grammarist.com
+- jerusalemonline.com
+- lucianne.com
+- phonesreview.co.uk
+- thefreethoughtproject.com
+- veteranstoday.com
+- yad2.co.il
