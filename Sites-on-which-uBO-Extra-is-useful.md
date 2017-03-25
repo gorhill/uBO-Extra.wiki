@@ -14,10 +14,11 @@ Sites:
 
 - baltimoresun.com
 - boston.com
+- calgaryherald.com
 - capitalgazette.com
 - carrollcountytimes.com
-- celebuzz.com
 - celebslam.com
+- celebuzz.com
 - chicagotribune.com
 - citypaper.com
 - computershopper.com
@@ -27,8 +28,11 @@ Sites:
 - dailypress.com
 - deathandtaxesmag.com
 - delmartimes.net
+- edmontonjournal.com
+- edmunds.com
 - everydayhealth.com
 - extremetech.com
+- financialpost.com
 - gamerevolution.com
 - geek.com
 - gofugyourself.com
@@ -39,12 +43,16 @@ Sites:
 - idigitaltimes.com
 - infinitiev.com
 - lajollalight.com
+- leaderpost.com
 - lolking.net
-- mcall.com
 - mamaslatinas.com
+- mcall.com
 - mmo-champion.com
+- montrealgazette.com
 - nasdaq.com
+- nationalpost.com
 - orlandosentinel.com
+- ottawacitizen.com
 - pcmag.com
 - popphoto.com
 - ranchosantafereview.com
@@ -59,6 +67,8 @@ Sites:
 - stereogum.com
 - sun-sentinel.com
 - thefrisky.com
+- theprovince.com
+- thestarphoenix.com
 - thesuperficial.com
 - timeanddate.com
 - tmn.today
@@ -67,13 +77,18 @@ Sites:
 - vancouversun.com
 - vibe.com
 - weather.com
+- windsorstar.com
 - wowhead.com
 - zam.com
 
 ## Upmanager
 
+- 101greatgoals.com
 - allthetests.com
 - biology-online.org
+- destructoid.com
+- eurweb.com
+- fullmatchesandshows.com
 - grammarist.com
 - jerusalemonline.com
 - lucianne.com
