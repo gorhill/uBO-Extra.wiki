@@ -95,4 +95,5 @@ Sites:
 - phonesreview.co.uk
 - thefreethoughtproject.com
 - veteranstoday.com
+- walla.co.il
 - yad2.co.il
