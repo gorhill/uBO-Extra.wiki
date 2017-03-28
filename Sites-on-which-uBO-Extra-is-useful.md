@@ -8,7 +8,7 @@ Sites: Everywhere.
 
 ## Instart Logic
 
-The purpose of Instart Logic technology is to disguise 3rd-party requests as 1st-party requests, thus bypassing content blockers and also the ability of browsers to block 3rd-party cookies.
+The purpose of Instart Logic technology is to disguise 3rd-party requests as 1st-party requests, thus bypassing content blockers, and even the ability of browsers to block 3rd-party cookies (because they are stored as 1st-party cookies):<br>![](https://cloud.githubusercontent.com/assets/585534/21322587/d3541398-c5e7-11e6-8c72-5dd0defd6635.png)
 
 Sites:
 
