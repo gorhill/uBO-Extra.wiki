@@ -83,6 +83,8 @@ Sites:
 
 ## Upmanager
 
+Working around content blockers using WebRTC.
+
 - 101greatgoals.com
 - allthetests.com
 - biology-online.org
