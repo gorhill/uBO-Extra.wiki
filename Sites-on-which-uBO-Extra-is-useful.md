@@ -76,7 +76,6 @@ Sites:
 - twincities.com
 - vancouversun.com
 - vibe.com
-- weather.com
 - windsorstar.com
 - wowhead.com
 - zam.com
