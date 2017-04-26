@@ -15,6 +15,7 @@ Sites:
 - baltimoresun.com
 - boston.com
 - calgaryherald.com
+- calgarysun.com
 - capitalgazette.com
 - carrollcountytimes.com
 - celebslam.com
@@ -29,9 +30,11 @@ Sites:
 - deathandtaxesmag.com
 - delmartimes.net
 - edmontonjournal.com
+- edmontonsun.com
 - edmunds.com
 - everydayhealth.com
 - extremetech.com
+- fieldandstream.com
 - financialpost.com
 - gamerevolution.com
 - geek.com
@@ -53,6 +56,7 @@ Sites:
 - nationalpost.com
 - orlandosentinel.com
 - ottawacitizen.com
+- ottawasun.com
 - pcmag.com
 - popphoto.com
 - ranchosantafereview.com
@@ -61,11 +65,13 @@ Sites:
 - sandiegouniontribune.com
 - saveur.com
 - sherdog.com
+- slickdeals.net
 - southflorida.com
 - spin.com
 - sporcle.com
 - stereogum.com
 - sun-sentinel.com
+- tf2outpost.com
 - thefrisky.com
 - theprovince.com
 - thestarphoenix.com
@@ -77,6 +83,7 @@ Sites:
 - vancouversun.com
 - vibe.com
 - windsorstar.com
+- winnipegsun.com
 - wowhead.com
 - zam.com
 
