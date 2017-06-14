@@ -26,6 +26,7 @@ Sites:
 - courant.com
 - csgoutpost.com
 - ctnow.com
+- cycleworld.com
 - dailypress.com
 - deathandtaxesmag.com
 - delmartimes.net
@@ -47,6 +48,7 @@ Sites:
 - infinitiev.com
 - lajollalight.com
 - leaderpost.com
+- lifewire.com
 - lolking.net
 - mamaslatinas.com
 - mcall.com
@@ -59,6 +61,7 @@ Sites:
 - ottawasun.com
 - pcmag.com
 - popphoto.com
+- popsci.com
 - ranchosantafereview.com
 - ranker.com
 - realclearpolitics.com
@@ -75,8 +78,10 @@ Sites:
 - tf2outpost.com
 - thefrisky.com
 - theprovince.com
+- thespruce.com
 - thestarphoenix.com
 - thesuperficial.com
+- thoughtco.com
 - timeanddate.com
 - tmn.today
 - torontosun.com
