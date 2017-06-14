@@ -42,6 +42,7 @@ Sites:
 - gofugyourself.com
 - growthspotter.com
 - hearthhead.com
+- hockeysfuture.com
 - hoylosangeles.com
 - ibtimes.com
 - idigitaltimes.com
