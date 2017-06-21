@@ -101,6 +101,7 @@ Working around content blockers using WebRTC.
 Sites:
 
 - 101greatgoals.com
+- 4chan.org
 - allthetests.com
 - biology-online.org
 - destructoid.com
