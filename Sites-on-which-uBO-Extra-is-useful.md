@@ -30,6 +30,7 @@ Sites:
 - dailypress.com
 - deathandtaxesmag.com
 - delmartimes.net
+- download.cnet.com
 - edmontonjournal.com
 - edmontonsun.com
 - edmunds.com
