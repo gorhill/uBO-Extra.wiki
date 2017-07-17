@@ -54,6 +54,8 @@ Sites:
 - lolking.net
 - mamaslatinas.com
 - mcall.com
+- metacritic.com
+- metrolyrics.com
 - mmo-champion.com
 - montrealgazette.com
 - nasdaq.com
