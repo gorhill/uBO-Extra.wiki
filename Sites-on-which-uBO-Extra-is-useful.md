@@ -94,6 +94,7 @@ Sites:
 - vibe.com
 - windsorstar.com
 - winnipegsun.com
+- wrestlezone.com
 - wowhead.com
 - zam.com
 
