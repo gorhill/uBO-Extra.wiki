@@ -94,8 +94,8 @@ Sites:
 - vibe.com
 - windsorstar.com
 - winnipegsun.com
-- wrestlezone.com
 - wowhead.com
+- wrestlezone.com
 - zam.com
 
 ## Upmanager
