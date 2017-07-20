@@ -38,6 +38,7 @@ Sites:
 - extremetech.com
 - fieldandstream.com
 - financialpost.com
+- gamepedia.com
 - gamerevolution.com
 - geek.com
 - gofugyourself.com
