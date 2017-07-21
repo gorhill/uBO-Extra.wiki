@@ -74,7 +74,6 @@ Sites:
 - sandiegouniontribune.com
 - saveur.com
 - sherdog.com
-- slickdeals.net
 - southflorida.com
 - spin.com
 - sporcle.com
