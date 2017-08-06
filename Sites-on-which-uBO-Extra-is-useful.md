@@ -93,6 +93,7 @@ Sites:
 - twincities.com
 - vancouversun.com
 - vibe.com
+- wikia.com
 - windsorstar.com
 - winnipegsun.com
 - wowhead.com
