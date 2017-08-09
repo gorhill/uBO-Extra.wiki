@@ -81,6 +81,7 @@ Sites:
 - stereogum.com
 - sun-sentinel.com
 - tf2outpost.com
+- thebalance.com
 - thefrisky.com
 - theprovince.com
 - thespruce.com
