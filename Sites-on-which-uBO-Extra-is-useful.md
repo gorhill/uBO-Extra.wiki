@@ -60,6 +60,7 @@ Sites:
 - metrolyrics.com
 - mmo-champion.com
 - montrealgazette.com
+- msn.com
 - nasdaq.com
 - nationalpost.com
 - orlandosentinel.com
