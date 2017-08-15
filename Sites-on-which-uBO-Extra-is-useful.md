@@ -22,6 +22,7 @@ Sites:
 - celebuzz.com
 - chicagotribune.com
 - chowhound.com
+- chroniclelive.co.uk
 - citypaper.com
 - computershopper.com
 - courant.com
@@ -41,7 +42,6 @@ Sites:
 - financialpost.com
 - gamepedia.com
 - gamerevolution.com
-- geek.com
 - gofugyourself.com
 - growthspotter.com
 - hearthhead.com
