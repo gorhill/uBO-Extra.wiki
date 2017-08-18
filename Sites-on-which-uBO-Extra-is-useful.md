@@ -18,8 +18,6 @@ Sites:
 - calgarysun.com
 - capitalgazette.com
 - carrollcountytimes.com
-- celebslam.com
-- celebuzz.com
 - chicagotribune.com
 - chowhound.com
 - chroniclelive.co.uk
@@ -40,7 +38,6 @@ Sites:
 - extremetech.com
 - fieldandstream.com
 - financialpost.com
-- gamepedia.com
 - gamerevolution.com
 - gofugyourself.com
 - growthspotter.com
@@ -48,7 +45,6 @@ Sites:
 - hockeysfuture.com
 - hoylosangeles.com
 - ibtimes.com
-- idigitaltimes.com
 - infinitiev.com
 - lajollalight.com
 - leaderpost.com
@@ -83,14 +79,11 @@ Sites:
 - sun-sentinel.com
 - tf2outpost.com
 - thebalance.com
-- thefrisky.com
 - theprovince.com
 - thespruce.com
 - thestarphoenix.com
-- thesuperficial.com
 - thoughtco.com
 - timeanddate.com
-- tmn.today
 - torontosun.com
 - twincities.com
 - vancouversun.com
