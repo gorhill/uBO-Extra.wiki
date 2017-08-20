@@ -2,10 +2,6 @@
 
 Sites: Everywhere, if you are using a browser which is based on Chromium version 57 and earlier.
 
-## WebRTC connection attempts
-
-Sites: Everywhere.
-
 ## Instart Logic
 
 The purpose of Instart Logic technology is to disguise 3rd-party requests as 1st-party requests, thus bypassing content blockers, and even the ability of browsers to block 3rd-party cookies (because they are stored as 1st-party cookies):<br>![](https://cloud.githubusercontent.com/assets/585534/21322587/d3541398-c5e7-11e6-8c72-5dd0defd6635.png)<br><sup>Notice adtechus.com, scorecardresearch.com, taboola.com, etc. cookies as 1st-party cookies, working around my "Block third-party cookies" browser setting. Instart Logic will detect when the developer console opens, and cleanup everything then to hide what it does. I had to trick IL's script into thinking the dev console was not open to take the pic above.</sup>
