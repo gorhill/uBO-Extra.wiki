@@ -1,4 +1,4 @@
-## websocket connection attempts
+## WebSocket connection attempts
 
 Sites: Everywhere, if you are using a browser which is based on Chromium version 57 and earlier.
 
