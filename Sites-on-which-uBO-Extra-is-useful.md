@@ -48,6 +48,7 @@ Sites:
 - infinitiev.com
 - lajollalight.com
 - leaderpost.com
+- legacy.com
 - lifewire.com
 - lolking.net
 - mamaslatinas.com
