@@ -21,6 +21,7 @@ Sites:
 - chowhound.com
 - chroniclelive.co.uk
 - citypaper.com
+- cnet.com
 - computershopper.com
 - courant.com
 - csgoutpost.com
