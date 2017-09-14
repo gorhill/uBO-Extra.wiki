@@ -11,12 +11,14 @@ See:
 
 Sites:
 
+- afterellen.com
 - baltimoresun.com
 - boston.com
 - calgaryherald.com
 - calgarysun.com
 - capitalgazette.com
 - carrollcountytimes.com
+- cattime.com
 - chicagotribune.com
 - chowhound.com
 - chroniclelive.co.uk
@@ -24,17 +26,22 @@ Sites:
 - cnet.com
 - computershopper.com
 - courant.com
+- craveonline.com
 - csgoutpost.com
 - ctnow.com
 - cycleworld.com
 - dailypress.com
+- dayzdb.com
 - deathandtaxesmag.com
 - delmartimes.net
 - dogtime.com
+- dotaoutpost.com
 - download.cnet.com
 - edmontonjournal.com
 - edmontonsun.com
 - edmunds.com
+- esohead.com
+- everquest.allakhazam.com
 - everydayhealth.com
 - extremetech.com
 - fieldandstream.com
@@ -57,8 +64,11 @@ Sites:
 - metacritic.com
 - metrolyrics.com
 - mmo-champion.com
+- momtastic.com
 - montrealgazette.com
 - msn.com
+- musicfeeds.com.au
+- mustangandfords.com
 - nasdaq.com
 - nationalpost.com
 - newsarama.com
@@ -71,6 +81,7 @@ Sites:
 - ranchosantafereview.com
 - ranker.com
 - realclearpolitics.com
+- realitytea.com
 - redeyechicago.com
 - sandiegouniontribune.com
 - saveur.com
@@ -81,14 +92,17 @@ Sites:
 - sporcle.com
 - stereogum.com
 - sun-sentinel.com
+- superherohype.com
 - tf2outpost.com
 - thebalance.com
+- thefashionspot.com
 - theprovince.com
 - thespruce.com
 - thestarphoenix.com
 - thoughtco.com
 - timeanddate.com
 - torontosun.com
+- totalbeauty.com
 - tv.com
 - twincities.com
 - vancouversun.com
