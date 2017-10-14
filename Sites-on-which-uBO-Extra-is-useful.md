@@ -58,6 +58,7 @@ Sites:
 - leaderpost.com
 - legacy.com
 - lifewire.com
+- livescience.com
 - lolking.net
 - mamaslatinas.com
 - mcall.com
@@ -88,6 +89,7 @@ Sites:
 - seattlepi.com
 - sherdog.com
 - southflorida.com
+- space.com
 - spin.com
 - sporcle.com
 - stereogum.com
@@ -103,10 +105,12 @@ Sites:
 - timeanddate.com
 - torontosun.com
 - totalbeauty.com
+- trustedreviews.com
 - tv.com
 - twincities.com
 - vancouversun.com
 - vibe.com
+- washingtonpost.com
 - wikia.com
 - windsorstar.com
 - winnipegsun.com
