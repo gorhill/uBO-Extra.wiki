@@ -47,6 +47,7 @@ Sites:
 - fieldandstream.com
 - financialpost.com
 - gamerevolution.com
+- geek.com
 - gofugyourself.com
 - growthspotter.com
 - hearthhead.com
@@ -77,6 +78,7 @@ Sites:
 - ottawacitizen.com
 - ottawasun.com
 - pcmag.com
+- playstationlifestyle.net
 - popphoto.com
 - popsci.com
 - ranchosantafereview.com
@@ -88,10 +90,12 @@ Sites:
 - saveur.com
 - seattlepi.com
 - sherdog.com
+- slate.com
 - southflorida.com
 - space.com
 - spin.com
 - sporcle.com
+- sportingnews.com
 - stereogum.com
 - sun-sentinel.com
 - superherohype.com
