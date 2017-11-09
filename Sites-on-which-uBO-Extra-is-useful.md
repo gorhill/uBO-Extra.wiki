@@ -46,6 +46,7 @@ Sites:
 - extremetech.com
 - fieldandstream.com
 - financialpost.com
+- focus.de
 - gamerevolution.com
 - geek.com
 - gofugyourself.com
