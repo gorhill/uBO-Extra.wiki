@@ -109,7 +109,10 @@ Sites:
 - thestarphoenix.com
 - thoughtco.com
 - timeanddate.com
+- tomshardware.co.uk
 - tomshardware.com
+- tomshardware.de
+- tomshardware.fr
 - torontosun.com
 - totalbeauty.com
 - trustedreviews.com
