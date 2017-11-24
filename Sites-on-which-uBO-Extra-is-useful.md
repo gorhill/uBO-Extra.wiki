@@ -58,6 +58,7 @@ Sites:
 - ibtimes.com
 - infinitiev.com
 - lajollalight.com
+- laptopmag.com
 - leaderpost.com
 - legacy.com
 - lifewire.com
@@ -109,6 +110,7 @@ Sites:
 - thestarphoenix.com
 - thoughtco.com
 - timeanddate.com
+- tomsguide.com
 - tomshardware.co.uk
 - tomshardware.com
 - tomshardware.de
