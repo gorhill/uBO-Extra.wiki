@@ -92,8 +92,10 @@ Sites:
 - sandiegouniontribune.com
 - saveur.com
 - seattlepi.com
+- sfgate.com
 - sherdog.com
 - slate.com
+- slickdeals.com
 - southflorida.com
 - space.com
 - spin.com
