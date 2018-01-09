@@ -95,7 +95,7 @@ Sites:
 - sfgate.com
 - sherdog.com
 - slate.com
-- slickdeals.com
+- slickdeals.net
 - southflorida.com
 - space.com
 - spin.com
