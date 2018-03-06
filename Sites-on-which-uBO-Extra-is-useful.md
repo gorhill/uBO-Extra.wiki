@@ -49,6 +49,7 @@ Sites:
 - edmontonjournal.com
 - edmontonsun.com
 - edmunds.com
+- emedicinehealth.com
 - esohead.com
 - everquest.allakhazam.com
 - everydayhealth.com
@@ -81,6 +82,7 @@ Sites:
 - marlinmag.com
 - mcall.com
 - medicaldaily.com
+- medicinenet.com
 - metacritic.com
 - metrolyrics.com
 - mmo-champion.com
