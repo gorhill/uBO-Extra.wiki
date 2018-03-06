@@ -88,6 +88,7 @@ Sites:
 - montrealgazette.com
 - motorcyclecruiser.com
 - motorcyclistonline.com
+- motortrend.com
 - msn.com
 - musicfeeds.com.au
 - mustangandfords.com
@@ -127,6 +128,7 @@ Sites:
 - sportfishingmag.com
 - sportingnews.com
 - sportrider.com
+- spox.com
 - stereogum.com
 - sun-sentinel.com
 - superherohype.com
