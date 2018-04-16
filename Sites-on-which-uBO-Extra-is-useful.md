@@ -160,11 +160,13 @@ Sites:
 - washingtonpost.com
 - waterskimag.com
 - wikia.com
+- windowscentral.com
 - windsorstar.com
 - winnipegsun.com
 - workingmother.com
 - wowhead.com
 - wrestlezone.com
+- xda-developers.com
 - yachtingmagazine.com
 - zam.com
 
