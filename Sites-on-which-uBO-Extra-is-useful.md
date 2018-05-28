@@ -96,6 +96,7 @@ Sites:
 - nasdaq.com
 - nationalpost.com
 - newsarama.com
+- newsweek.com
 - orlandosentinel.com
 - ottawacitizen.com
 - ottawasun.com
