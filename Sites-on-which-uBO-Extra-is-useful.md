@@ -133,6 +133,7 @@ Sites:
 - sportrider.com
 - spox.com
 - stereogum.com
+- streetchopperweb.com
 - sun-sentinel.com
 - superherohype.com
 - superstreetbike.com
@@ -156,6 +157,7 @@ Sites:
 - trustedreviews.com
 - tv.com
 - tvguide.com
+- tvtropes.org
 - twincities.com
 - utvdriver.com
 - vancouversun.com
