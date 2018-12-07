@@ -27,6 +27,7 @@ Sites:
 - chroniclelive.co.uk
 - citypaper.com
 - cnet.com
+- comingsoon.net
 - computershopper.com
 - courant.com
 - craveonline.com
