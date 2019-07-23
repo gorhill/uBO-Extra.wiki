@@ -174,6 +174,7 @@ Sites:
 - washingtonpost.com
 - waterskimag.com
 - webmd.com
+- wetteronline.de
 - wibc.com
 - wikia.com
 - windowscentral.com
