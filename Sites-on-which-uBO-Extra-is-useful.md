@@ -26,7 +26,6 @@ Sites:
 - chron.com
 - chroniclelive.co.uk
 - citypaper.com
-- cnet.com
 - comingsoon.net
 - computershopper.com
 - courant.com
@@ -52,7 +51,6 @@ Sites:
 - emedicinehealth.com
 - esohead.com
 - everquest.allakhazam.com
-- everydayhealth.com
 - extremetech.com
 - fieldandstream.com
 - financialpost.com
