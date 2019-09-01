@@ -57,6 +57,7 @@ Sites:
 - floridatravellife.com
 - flyingmag.com
 - focus.de
+- foxsports.com.au
 - gamepedia.com
 - gamerevolution.com
 - gamespot.com
@@ -69,7 +70,6 @@ Sites:
 - hotbikeweb.com
 - hoylosangeles.com
 - ibtimes.com
-- ign.com
 - infinitiev.com
 - islands.com
 - lajollalight.com
@@ -85,7 +85,6 @@ Sites:
 - mcall.com
 - medicaldaily.com
 - medicinenet.com
-- metrolyrics.com
 - mmo-champion.com
 - momtastic.com
 - montrealgazette.com
@@ -159,8 +158,6 @@ Sites:
 - torontosun.com
 - totalbeauty.com
 - trustedreviews.com
-- tv.com
-- tvguide.com
 - tvtropes.org
 - twincities.com
 - utvdriver.com
