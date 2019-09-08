@@ -85,6 +85,8 @@ Sites:
 - mcall.com
 - medicaldaily.com
 - medicinenet.com
+- metacritic.com
+- metrolyrics.com
 - mmo-champion.com
 - momtastic.com
 - montrealgazette.com
@@ -110,6 +112,7 @@ Sites:
 - ranchosantafereview.com
 - range365.com
 - ranker.com
+- ratemyprofessors.com
 - realclearpolitics.com
 - realitytea.com
 - redeyechicago.com
@@ -158,6 +161,8 @@ Sites:
 - torontosun.com
 - totalbeauty.com
 - trustedreviews.com
+- tv.com
+- tvguide.com
 - tvtropes.org
 - twincities.com
 - utvdriver.com
